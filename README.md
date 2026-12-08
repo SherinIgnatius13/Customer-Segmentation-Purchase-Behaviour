@@ -1,7 +1,5 @@
 # Customer-Segmentation-Purchase-Behaviour
 
-# Customer Segmentation Based on Purchase Behaviour
-
 ## 1. Project Overview
 
 This project involves cleaning and preprocessing customer purchase data using Python. The primary focus is on improving data quality by identifying and addressing missing values, duplicate records and data inconsistencies. The cleaned dataset provides a reliable foundation for further customer behaviour analysis and segmentation.
